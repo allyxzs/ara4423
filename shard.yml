@@ -1,0 +1,7 @@
+name: ara4423
+version: 1.0.0
+description: ARA 4423 Guide Comics & Manga reading agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
